@@ -1,0 +1,11 @@
+{
+ "users": [
+  {
+   "login": "gleb2026",
+   "name": "Гліб Красуцький Олександрович",
+   "role": "admin",
+   "salt": "mx02bypju1e0mx02bypjwpjl",
+   "hash": "5727cf72fa537ce593faf5bf2dc7985b3995ac4f902e77e333ffbf7ecc8c2daa"
+  }
+ ]
+}
