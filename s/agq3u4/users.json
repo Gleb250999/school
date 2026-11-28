@@ -6,6 +6,18 @@
    "role": "director",
    "salt": "mx0347jfw1pxmx0347jfivmj",
    "hash": "5449e7f0392e29059e6695d393e9e92d487fca22b6b77a07a1990d0ea74d67e2"
+  },
+  {
+   "login": "mykolaivna.anastasiia",
+   "name": "Анастасія Миколаївна",
+   "first": "Анастасія",
+   "last": "Миколаївна",
+   "birth": null,
+   "role": "teacher",
+   "classId": null,
+   "salt": "mx035jsedfnemx035jsev8uw",
+   "hash": "ecfbaaeb4f5907042f50e23233c50c8abebdf6d73d3ca6388024e087e199d33a",
+   "by": "gleb2026"
   }
  ]
 }
