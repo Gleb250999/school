@@ -1,6 +1,11 @@
 {
  "name": "Flare",
  "code": "agq3u4",
- "custom": [],
+ "custom": [
+  {
+   "id": "cmy4i161v5grp",
+   "name": "Уууу"
+  }
+ ],
  "created": "2026-11-28"
 }
